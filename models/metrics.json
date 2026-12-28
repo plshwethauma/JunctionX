@@ -1,0 +1,25 @@
+{
+  "columns": [
+    "direction",
+    "queue",
+    "count",
+    "speed",
+    "green",
+    "red",
+    "last5",
+    "last20",
+    "trend",
+    "mean",
+    "std",
+    "samples"
+  ],
+  "version": "3.5.0",
+  "horizon": 80,
+  "discharge": 0.491869918699187,
+  "train_runs": 20,
+  "test_runs": 5,
+  "mae": 3.700376510620117,
+  "rmse": 5.256152629852295,
+  "coverage": 0.79296875,
+  "width": 11.984264373779297
+}

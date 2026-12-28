@@ -1,0 +1,10 @@
+<configuration>
+  <input>
+    <net-file value="../networks/cross.net.xml"/>
+    <route-files value="../routes/example.rou.xml"/>
+    <additional-files value="../networks/loops.add.xml"/>
+  </input>
+  <time><end value="600"/></time>
+  <processing><time-to-teleport value="-1"/></processing>
+  <report><no-step-log value="true"/><duration-log.disable value="true"/></report>
+</configuration>

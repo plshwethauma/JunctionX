@@ -1,0 +1,1 @@
+<edges><edge id="NJ" from="N" to="J" speed="13.89"/><edge id="JN" from="J" to="N" speed="13.89"/><edge id="SJ" from="S" to="J" speed="13.89"/><edge id="JS" from="J" to="S" speed="13.89"/><edge id="EJ" from="E" to="J" speed="13.89"/><edge id="JE" from="J" to="E" speed="13.89"/><edge id="WJ" from="W" to="J" speed="13.89"/><edge id="JW" from="J" to="W" speed="13.89"/></edges>
